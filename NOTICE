@@ -1,0 +1,37 @@
+apprentice
+Copyright 2024 Jamie Oliver
+
+This repository contains worked exercises from fast.ai's "Practical Deep
+Learning for Coders" course. The notebooks are derivative works: each one
+names the upstream material it is based on, in its own opening cell.
+
+Five of the six derive from fast.ai's course22 repository:
+
+    https://github.com/fastai/course22
+    Copyright fast.ai
+    Licensed under the Apache License, Version 2.0
+
+  gen/2409-bird             00-is-it-a-bird-creating-a-model-from-your-own-data.ipynb
+  gen/2409-cats             02-saving-a-basic-fastai-model.ipynb
+  gen/2410-titanic-dataset  clean/05-linear-model-and-neural-net-from-scratch.ipynb
+  gen/2410-titanic-model    clean/05-linear-model-and-neural-net-from-scratch.ipynb
+  gen/2410-titanic-xgboost  (derived in turn from gen/2410-titanic-model)
+
+One derives from a Kaggle notebook by the same author:
+
+    https://www.kaggle.com/code/jhoward/getting-started-with-nlp-for-absolute-beginners
+    Jeremy Howard
+
+  gen/2409-patents
+
+Changes made: each notebook was re-worked as a learning exercise —
+re-executed against different data, restructured, and in several cases
+extended well beyond the original (the Titanic branches add a full
+dataset-preparation stage and an XGBoost variant that have no upstream
+counterpart). The outputs committed here are from those runs, not the
+originals.
+
+This repository was licensed MIT until August 2026, when it was
+consolidated from six separate repositories. Apache-2.0 was adopted to
+match the upstream licence, which the MIT grant did not properly carry
+forward.
